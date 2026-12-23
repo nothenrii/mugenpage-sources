@@ -16,7 +16,7 @@ MugenPage isn't affiliated with any of the sites these sources read. Stories bel
 A source belongs here only if the site itself publishes the work with its rights holder's permission:
 
 - **Public domain libraries**: Standard Ebooks, Project Gutenberg, Wikisource, Internet Archive.
-- **Sites where authors post their own work**: original fiction platforms (Royal Road, Honeyfeed, Inkitt, Syosetu, Kakuyomu, Naver Challenge League), fan fiction archives (Archive of Our Own, FanFiction.Net, Fimfiction, Ficbook) and writing forums (SpaceBattles, Sufficient Velocity, AlternateHistory.com).
+- **Sites where authors post their own work**: original fiction platforms (Royal Road, Syosetu, Kakuyomu), fan fiction archives (Archive of Our Own, FanFiction.Net) and writing forums (SpaceBattles, Sufficient Velocity, AlternateHistory.com).
 
 It leaves out sites that repost or translate other people's work, aggregators of those sites, and platforms that sell chapters. A source here must also be pure data (no `script` field), go through the site's own pages at a polite pace, and never get past a bot check or a paywall by any means other than the reader doing it themselves.
 
