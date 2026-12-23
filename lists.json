@@ -1,0 +1,28 @@
+{
+  "index.min.json": {
+    "name": "MugenPage sources",
+    "sources": [
+      "standardebooks",
+      "gutenberg",
+      "wikisource",
+      "internetarchive",
+      "ao3",
+      "ffn",
+      "fimfiction",
+      "ficbook",
+      "royalroad",
+      "honeyfeed",
+      "inkitt",
+      "syosetu",
+      "kakuyomu",
+      "naver-challenge",
+      "spacebattles",
+      "sufficientvelocity",
+      "alternatehistory"
+    ]
+  },
+  "public-domain.min.json": {
+    "name": "Public domain libraries",
+    "sources": ["standardebooks", "gutenberg", "wikisource"]
+  }
+}
